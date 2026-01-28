@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables / secrets
+.env
+
+# Model files (optional – if large)
+*.pkl
+*.joblib
+
+# Data files (optional – if large)
+*.csv
+*.xlsx
+*.parquet
